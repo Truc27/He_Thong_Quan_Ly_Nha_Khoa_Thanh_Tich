@@ -1,0 +1,4 @@
+# Django 5.2 is the LTS series and supports Python 3.11 and 3.12.
+Django>=5.2,<5.3
+python-dotenv>=1.0,<2.0
+Pillow>=11.0,<13.0

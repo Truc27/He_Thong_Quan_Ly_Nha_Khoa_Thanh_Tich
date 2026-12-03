@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}{{ module_title }} · Phòng khám Thành Tích{% endblock %}
+{% block content %}
+<section class="page-heading">
+    <p class="eyebrow">MODULE · {{ module_owner }}</p>
+    <h1>{{ module_title }}</h1>
+    <p>{{ module_description }}</p>
+</section>
+<div class="notice-card">
+    <strong>Khung ban đầu</strong>
+    <p>Trang này đã được nối URL để nhóm có điểm bắt đầu. Chức năng, biểu mẫu và dữ liệu sẽ được phát triển theo yêu cầu đã thống nhất và Pull Request của thành viên phụ trách.</p>
+</div>
+<a class="back-link" href="{% url 'core:home' %}">← Quay lại trang tổng quan</a>
+{% endblock %}

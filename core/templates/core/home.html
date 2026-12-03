@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+    <p class="eyebrow">PROJECT STARTER · DJANGO</p>
+    <h1>Hệ thống quản lý phòng khám nha khoa Thành Tích</h1>
+    <p>Bộ khung làm việc chung cho nhóm N1–N5. Luồng chính được triển khai xuyên suốt từ đặt lịch đến báo cáo.</p>
+    <a class="primary-button inline-button" href="{% url 'accounts:login' %}">Đăng nhập hệ thống</a>
+</section>
+<section class="section-block">
+    <h2>Luồng nghiệp vụ chính</h2>
+    <div class="flow-grid">
+        <div class="flow-step"><span>N1</span><strong>Đặt lịch</strong><small>Xác nhận lịch hẹn</small></div>
+        <div class="flow-step"><span>N3</span><strong>Check-in</strong><small>Tiếp nhận bệnh nhân</small></div>
+        <div class="flow-step"><span>N3</span><strong>Bác sĩ khám</strong><small>Ghi nhận khám bệnh</small></div>
+        <div class="flow-step"><span>N4</span><strong>Hóa đơn</strong><small>Thu tiền</small></div>
+        <div class="flow-step"><span>N4</span><strong>Báo cáo</strong><small>Tổng hợp dữ liệu</small></div>
+    </div>
+</section>
+<section class="section-block">
+    <h2>Các khu vực phát triển</h2>
+    <div class="module-grid">
+        <a class="module-card" href="{% url 'appointments:index' %}"><strong>Đặt lịch & xác nhận</strong><span>N1 · phối hợp N3</span></a>
+        <a class="module-card" href="{% url 'examinations:index' %}"><strong>Check-in & khám bệnh</strong><span>N3</span></a>
+        <a class="module-card" href="{% url 'billing:index' %}"><strong>Hóa đơn & thu tiền</strong><span>N4</span></a>
+        <a class="module-card" href="{% url 'reports:index' %}"><strong>Báo cáo</strong><span>N4</span></a>
+        <a class="module-card" href="{% url 'patients:index' %}"><strong>Hồ sơ bệnh nhân</strong><span>N2</span></a>
+        <a class="module-card" href="{% url 'clinic:index' %}"><strong>Dữ liệu cấu hình</strong><span>N5</span></a>
+    </div>
+</section>
+{% endblock %}
