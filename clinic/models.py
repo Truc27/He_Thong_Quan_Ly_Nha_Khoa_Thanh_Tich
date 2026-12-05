@@ -137,6 +137,7 @@ class Employee(models.Model):
     # =========================
     # 7. CẤU HÌNH MODEL
     class Meta:
+        db_table = "employees"
         verbose_name = "Nhân viên"
         verbose_name_plural = "Danh sách nhân viên"
         ordering = ["code"]
